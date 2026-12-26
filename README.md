@@ -59,8 +59,11 @@ The skill follows the open Agent Skills format (a folder with `SKILL.md`, `name`
 `description` in the front matter), which OpenAI's products read as well.
 
 - **Codex CLI and IDE extension:** copy `skills/researching-brewing-literature/` to
-  `~/.codex/skills/` and restart Codex. OpenAI's documentation names `.codex/skills/` and
-  `.agents/skills/` for project skills; check the current Codex documentation for the one in use.
+  `~/.codex/skills/` (or `~/.agents/skills/`) and restart Codex. Codex lists the skill in its
+  skills table and loads `SKILL.md` and the `references/` files on demand; this was checked with
+  Codex CLI 0.180.0 against a local model through Ollama. OpenAI's documentation names
+  `.codex/skills/` and `.agents/skills/` for project skills; check the current Codex
+  documentation for the one in use.
 - **ChatGPT** (Business, Enterprise, Healthcare and Edu workspaces): Skills, Create, Upload from
   your computer, with the zip from `./scripts/package.sh`. Availability depends on workspace
   settings.
