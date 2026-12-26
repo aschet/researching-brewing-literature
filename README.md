@@ -24,16 +24,16 @@ A skill for finding, ranking and obtaining beer-brewing literature.
 ### Claude Code, as a Plugin
 
 ```bash
-claude plugin marketplace add <owner>/<repo>
+claude plugin marketplace add aschet/researching-brewing-literature
 claude plugin install researching-brewing-literature@brewing-literature
 ```
 
-From a local clone, use its path instead of `<owner>/<repo>`.
+From a local clone, use its path instead of `aschet/researching-brewing-literature`.
 
 ### Claude Code, as a Plain Skill
 
 ```bash
-git clone <repo-url> researching-brewing-literature
+git clone https://github.com/aschet/researching-brewing-literature.git researching-brewing-literature
 ln -s "$PWD/researching-brewing-literature/skills/researching-brewing-literature" ~/.claude/skills/
 ```
 
@@ -78,6 +78,10 @@ documentation for the location.
 Ask for literature on a brewing topic, a reading list, the full text of a paper or DOI, or a
 check of a reference. Example: "Which literature do you recommend on EBC wort colour? My library
 is in `~/Brauen`."
+
+## License
+
+MIT, see `LICENSE`.
 
 ## Layout
 
