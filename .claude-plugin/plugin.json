@@ -1,0 +1,7 @@
+{
+  "name": "researching-brewing-literature",
+  "version": "0.1.0",
+  "description": "Finds, ranks and obtains beer-brewing literature (MEBAK, EBC, ASBC, journals, technical books, home-brewing authors), writes reading lists, keeps BibTeX files correct and files PDFs into a local library.",
+  "author": { "name": "Thomas Ascher" },
+  "keywords": ["brewing", "beer", "literature", "research", "bibtex", "mebak", "ebc"]
+}

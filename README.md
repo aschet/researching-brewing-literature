@@ -1,0 +1,73 @@
+# Researching Brewing Literature
+
+A skill for finding, ranking and obtaining beer-brewing literature.
+
+- **Ranks sources** by fit, tier and directness: analytical standards (MEBAK, EBC, ASBC) first,
+  then journals and technical books, then home-brewing sources.
+- **Cites methods at their original:** formulas and constants are traced from calculators and
+  books back to the publication where they originate.
+- **Searches locally first,** including the full text of your PDFs and e-books, then online
+  (Crossref, OpenAlex, open-access repositories, archived copies).
+- **Writes reading lists** and, for article work, a checked `.bib` file and an `evidence.md`
+  that records what each source supports and what could not be obtained.
+- **Files PDFs** into your library with a fixed naming scheme and topic folders.
+
+## Requirements
+
+- `python3` and `pdftotext` (Poppler) for searching PDFs.
+- A browser tool, where a site needs one to deliver a PDF.
+- A folder for your library; the skill asks for it on first use, together with any further folders
+  that hold sources (magazine archives, books).
+
+## Installation
+
+### Claude Code, as a Plugin
+
+```bash
+claude plugin marketplace add <owner>/<repo>
+claude plugin install researching-brewing-literature@brewing-literature
+```
+
+From a local clone, use its path instead of `<owner>/<repo>`.
+
+### Claude Code, as a Plain Skill
+
+```bash
+git clone <repo-url> researching-brewing-literature
+ln -s "$PWD/researching-brewing-literature/skills/researching-brewing-literature" ~/.claude/skills/
+```
+
+Use a project's `.claude/skills/` instead of `~/.claude/skills/` to limit it to that project.
+
+### Claude Desktop and claude.ai
+
+Build the zip and upload it under Settings, Capabilities, Skills (code execution must be
+enabled):
+
+```bash
+./scripts/package.sh
+```
+
+### Claude Agent SDK
+
+Place the skill folder in `.claude/skills/` of the SDK's working directory, set `settingSources`
+to include `"project"` and add `"Skill"` to `allowedTools`.
+
+### Other Tools That Read Agent Skills
+
+The skill is a folder with a `SKILL.md`. Copy `skills/researching-brewing-literature/` into the
+tool's skills folder, for example `~/.codex/skills/` for Codex CLI; see the tool's documentation
+for the location.
+
+## Usage
+
+Ask for literature on a brewing topic, a reading list, the full text of a paper or DOI, or a
+check of a reference. Example: "Which literature do you recommend on EBC wort colour? My library
+is in `~/Brauen`."
+
+## Layout
+
+- `skills/researching-brewing-literature/SKILL.md` workflow and ranking.
+- `skills/researching-brewing-literature/references/` source list, fetching routes, BibTeX rules
+  and the library scheme.
+- `scripts/package.sh` builds the upload zip.

@@ -1,0 +1,12 @@
+{
+  "name": "brewing-literature",
+  "owner": { "name": "Thomas Ascher" },
+  "plugins": [
+    {
+      "name": "researching-brewing-literature",
+      "source": "./",
+      "description": "Brewing literature research: ranked sources, reading lists, BibTeX, local library.",
+      "version": "0.1.0"
+    }
+  ]
+}
