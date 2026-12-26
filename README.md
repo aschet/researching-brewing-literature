@@ -53,11 +53,25 @@ enabled):
 Place the skill folder in `.claude/skills/` of the SDK's working directory, set `settingSources`
 to include `"project"` and add `"Skill"` to `allowedTools`.
 
+### OpenAI Codex and ChatGPT
+
+The skill follows the open Agent Skills format (a folder with `SKILL.md`, `name` and
+`description` in the front matter), which OpenAI's products read as well.
+
+- **Codex CLI and IDE extension:** copy `skills/researching-brewing-literature/` to
+  `~/.codex/skills/` and restart Codex. OpenAI's documentation names `.codex/skills/` and
+  `.agents/skills/` for project skills; check the current Codex documentation for the one in use.
+- **ChatGPT** (Business, Enterprise, Healthcare and Edu workspaces): Skills, Create, Upload from
+  your computer, with the zip from `./scripts/package.sh`. Availability depends on workspace
+  settings.
+- **OpenAI API:** upload the zip through the Skills API.
+
+The instructions mention "a browser tool"; any browsing tool the platform offers serves.
+
 ### Other Tools That Read Agent Skills
 
-The skill is a folder with a `SKILL.md`. Copy `skills/researching-brewing-literature/` into the
-tool's skills folder, for example `~/.codex/skills/` for Codex CLI; see the tool's documentation
-for the location.
+Copy `skills/researching-brewing-literature/` into the tool's skills folder; see the tool's
+documentation for the location.
 
 ## Usage
 

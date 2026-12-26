@@ -117,7 +117,7 @@ its outcome, into the process notes or `evidence.md`:
 3. Other open locations of the same work: search by title and author in OpenAlex, CORE, BASE,
    Google Scholar and Europe PMC; for a thesis also the author's institute and the other
    repositories of the university.
-4. The browser (built-in browser or Claude in Chrome), where the user may already be signed in:
+4. The browser (the platform's browser tool), where the user may already be signed in:
    wait for a verification page to clear, reload once, then download from the landing page.
 5. A verification or sign-in page that does not clear is handed to the user to complete.
 6. Ask the user for the specific article or page, giving its reference, link or DOI and the
